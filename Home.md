@@ -118,7 +118,7 @@ All changes can be made in a single file:
 
 You will notice that in the first lines consists mostly of comments. These explain how the changes should look. Here they are explained again.
 
-### FAVICON
+### Favicon
 
 If you do not want a favicon, you have two options:
 
@@ -142,7 +142,7 @@ Option B)
 - Replace the path with the desired URL:
 ```{% set favicon = 'https://getbootstrap.com/docs/5.3/assets/img/favicons/favicon.ico' %}```
 
-### LOGO
+### Logo
 
 If you do not want a logo, you have two options:
 
@@ -166,11 +166,11 @@ Option B)
 - Replace the path with the desired URL:
 ```{% set logo = 'https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo.svg' %}```
 
-### COPYRIGHT (FOOTER)
+### Copyright (Footer)
 
 The copyright (footer) consists of two independent parts. The year and signature. You have the choice to enable/disable both or one of them.
 
-#### YEAR
+#### Year specification
 
 If you do not want a year specification, you have two options:
 
@@ -196,7 +196,7 @@ Option B) Show a time range, e.g. since establishment to current year (like © 2
 In case you don't want any dynamic changes you can hardcode the time range:<br>
 ```{% set copyrightyear = '2011-2018' %}```
 
-#### SIGNATURE
+#### Signature specification
 
 If you do not want a signature specification, you have two options:
 
@@ -212,7 +212,7 @@ If you want to show a signature specification, replace the following entry with 
 In this example the 'The Bootstrap Authors' is set as entry.<br>
 ```{% set copyrightsignature = 'The Bootstrap Authors' %}```
 
-### INDIVIDUAL DESIGN
+### Individual design
 
 Publicly accessible pages
 
@@ -241,7 +241,7 @@ As you will see the Twig template engine is still used and is still responsible 
  &nbsp; ⚠️ The ```bootstrap.twig``` refers to minified version of the above files. Make changes to both files or refer to the refular/non-minified version.<br>
  &nbsp; ⚠️ Don't forget to clear your browser cache before examining the changes.
 
-Enjoy! 🙌
+**Enjoy!** 🙌
 
 ---
 
