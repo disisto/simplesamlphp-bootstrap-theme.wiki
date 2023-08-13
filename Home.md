@@ -8,12 +8,20 @@ SimpleSAMLphp Bootstrap Theme is a child theme for <a href="https://github.com/s
 
 ## Content
 
-- [Requirements](https://github.com/disisto/simplesamlphp-bootstrap-theme/wiki#requirements)
-- [Installation](https://github.com/disisto/simplesamlphp-bootstrap-theme/wiki#installation0)
+- [Requirements](#requirements)
+- [Installation](#installation)
+  - [Download](#download)
+     - [cURL](#curl)
+     - [wget](#wget)
+     - [git](#git)
+  - [Enable Theme in config.php](#enable-theme-in-configphp)
 - [Customization](https://github.com/disisto/simplesamlphp-bootstrap-theme/wiki#customization)
-  - [Customized pages](https://github.com/disisto/simplesamlphp-bootstrap-theme/wiki#1-customized-pages)
-- [Script adaptation](https://github.com/disisto/simplesamlphp-bootstrap-theme/wiki#script-adaptation)
-  - [Edit file](https://github.com/disisto/simplesamlphp-bootstrap-theme/wiki#1-edit-file)
+  - [Favicon](#favicon)
+  - [Logo](#logo)
+  - [Copyright (footer)](#copyright-footer)
+     - [Year specification](#year-specification)
+     - [Signature specification](#signature-specification)
+  - [Individual design](#individual-design)
 
 ## Requirements
 
