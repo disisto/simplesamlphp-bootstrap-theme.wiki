@@ -28,9 +28,11 @@ When authentication occurs, the visitor is redirected to the Identity Provider (
 
 This is the default installation path. If your path is different, select the appropriate path.
 
-Let's download, unzip and move the needed files to it's destination.
+#### Download
 
-### cURL
+Let's download, unzip and move the needed files to it's destination. Choose the tool you prefer.
+
+#### cURL
 
 Open the right path:<br>
 ```cd /var/simplesamlphp/modules/```<br>
@@ -47,7 +49,7 @@ Move the desired folder to the correct path<br>
 Delete the unnecessary files<br>
 ```sudo rm -R simplesamlphp-bootstrap-theme-main*```<br>
 
-### wget
+#### wget
 
 Open the right path:<br>
 ```cd /var/simplesamlphp/modules/```<br>
@@ -65,7 +67,7 @@ Delete the unnecessary files<br>
 ```sudo rm -R simplesamlphp-bootstrap-theme-main/ main*```<br>
 
 
-### git
+#### git
 
 Open the right path:<br>
 ```cd /var/simplesamlphp/modules/```<br>
