@@ -14,7 +14,8 @@ SimpleSAMLphp Bootstrap Theme is a child theme for <a href="https://github.com/s
      - [cURL](#curl)
      - [wget](#wget)
      - [git](#git)
-  - [Enable Theme in config.php](#enable-theme-in-configphp)
+  - [Enable Theme](#enable-theme)
+  - [Switch Theme](#switch-theme)
 - [Customization](https://github.com/disisto/simplesamlphp-bootstrap-theme/wiki#customization)
   - [Favicon](#favicon)
   - [Logo](#logo)
@@ -25,8 +26,12 @@ SimpleSAMLphp Bootstrap Theme is a child theme for <a href="https://github.com/s
 
 ## Requirements
 
-- SimpleSAMLphp 2.0
-- Bootstrap 5.3  ${\color{grey}(needed  \space files  \space are  \space already  \space included  \space in  \space this  \space project)}$
+- SimpleSAMLphp ```2.0```
+- Bootstrap ```5.3```*  
+
+*Needed files are already included in this project.
+
+---
 
 ## Installation
 
@@ -35,6 +40,8 @@ When authentication occurs, the visitor is redirected to the Identity Provider (
 ```/var/simplesamlphp/modules/```
 
 This is the default installation path. If your path is different, select the appropriate path.
+
+---
 
 #### Download
 
@@ -89,9 +96,52 @@ Move the desired folder to the correct path<br>
 Delete the unnecessary files<br>
 ```sudo rm -R simplesamlphp-bootstrap-theme```<br>
 
-### Enable Theme in config.php
+---
+
+### Enable Module
 
 In order to enable the theme, we need to adjust the config.php and adjust the following entry:
+
+File: ```/var/simplesamlphp/config/config.php```
+
+from:
+
+```
+    'module.enable' => [
+        'exampleauth' => false,
+        'core' => true,
+        'admin' => true,
+        'saml' => true
+    ],
+```
+
+to
+
+```
+    'module.enable' => [
+        'bootstrap' => true,
+        'exampleauth' => false,
+        'core' => true,
+        'admin' => true,
+        'saml' => true
+    ],
+```
+
+This can be done comfortably with the stream editor **sed**.
+
+Enable theme:
+```sed -i "/   'module.enable' => \[/a\        'bootstrap' => true," /var/simplesamlphp/config/config.php```
+
+Disable theme:
+```sudo sed -i "/'bootstrap' => true/d" /var/simplesamlphp/config/config.php```
+
+---
+
+### Switch Theme
+
+In order to select the desired theme, we need to adjust the config.php and adjust the following entry:
+
+File: ```/var/simplesamlphp/config/config.php```
 
 ```'theme.use' => 'default',``` to
 
@@ -106,6 +156,8 @@ Disable theme:
 ```sudo sed -i "s/'theme\.use' => 'bootstrap:5',/'theme\.use' => 'default',/" /var/simplesamlphp/config/config.php```
 
 Congratulations! 🎉 If you now request the login prompt, you will see that the template is in use. Let's do some customization in the next chapter.
+
+---
 
 ## Customization
 
@@ -246,7 +298,7 @@ As you will see the Twig template engine is still used and is still responsible 
 | sign-in.css                       | ```/modules/bootstrap/public/assets/css/```   | Apart from the height setting for the attribute html/body, includes adjustments for login, header and error page. |
 | bootstrap.five.copyToClipboard.js | ```/modules/bootstrap/public/assets//js/```   | Enables the copy to clipboard function for a button in the error.twig. |
 
- &nbsp; ⚠️ The ```bootstrap.twig``` refers to minified version of the above files. Make changes to both files or refer to the refular/non-minified version.<br>
+ &nbsp; ⚠️ The ```bootstrap.twig``` refers to minified version of the above files. Make changes to both files or refer to the regular/non-minified version.<br>
  &nbsp; ⚠️ Don't forget to clear your browser cache before examining the changes.
 
 **Enjoy!** 🙌
