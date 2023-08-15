@@ -98,7 +98,7 @@ Delete the unnecessary files<br>
 
 ---
 
-### Enable Module
+### Enable Theme
 
 In order to enable the theme, we need to adjust the config.php and adjust the following entry:
 
