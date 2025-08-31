@@ -26,10 +26,10 @@ SimpleSAMLphp Bootstrap Theme is a child theme for <a href="https://github.com/s
 
 ## Requirements
 
-- SimpleSAMLphp ```2.0``` or ```2.1```
-- Bootstrap ```5.3```*  
-
-*Needed files are already included in this project.
+| SimpleSAMLphp Version | Theme Version                                                                       | Compatibility |
+|-----------------------|-------------------------------------------------------------------------------------|---------------|
+| 2.0.x - 2.2.1        | [0.2.1](https://github.com/disisto/simplesamlphp-bootstrap-theme/releases/tag/0.2.1) | Full          |
+| 2.2.2+               | [0.4.0](https://github.com/disisto/simplesamlphp-bootstrap-theme/releases/tag/0.4.0) | Full          |
 
 ---
 
@@ -296,7 +296,8 @@ As you will see the Twig template engine is still used and is still responsible 
 | File                              | Folder                                        |  Definition                                               |
 | --------------------------------- | --------------------------------------------- | --------------------------------------------------------- |
 | sign-in.css                       | ```/modules/bootstrap/public/assets/css/```   | Apart from the height setting for the attribute html/body, includes adjustments for login, header and error page. |
-| bootstrap.five.copyToClipboard.js | ```/modules/bootstrap/public/assets//js/```   | Enables the copy to clipboard function for a button in the error.twig. |
+| theme-init.js                     | ```/modules/bootstrap/public/assets/js/```    | for immediate theme application (prevents flash) |
+| theme-bundle.js                   | ```/modules/bootstrap/public/assets/js/```    | Unified all JavaScript functionality into single file: <br>- Clipboard copy<br>- Password show/hide <br>- Theme switcher (dark/light)<br>- Language selector |
 
  &nbsp; ⚠️ The ```bootstrap.twig``` refers to minified version of the above files. Make changes to both files or refer to the regular/non-minified version.<br>
  &nbsp; ⚠️ Don't forget to clear your browser cache before examining the changes.
