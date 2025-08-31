@@ -50,51 +50,79 @@ Let's download, unzip and move the needed files to it's destination. Choose the 
 #### cURL
 
 Open the right path:<br>
-```cd /var/simplesamlphp/modules/```<br>
+```bash
+cd /var/simplesamlphp/modules/
+```
 
-Download the repository via cURL<br>
-```sudo curl -LJO https://github.com/disisto/simplesamlphp-bootstrap-theme/archive/refs/heads/main.zip```<br>
+Download the repository via cURL
+```bash
+sudo curl -LJO https://github.com/disisto/simplesamlphp-bootstrap-theme/archive/refs/heads/main.zip
+```
 
-Unzip the downloaded repository<br>
-```sudo unzip simplesamlphp-bootstrap-theme-main.zip```<br>
+Unzip the downloaded repository
+```bash
+sudo unzip simplesamlphp-bootstrap-theme-main.zip
+```
 
-Move the desired folder to the correct path<br>
-```sudo mv simplesamlphp-bootstrap-theme-main/bootstrap .```<br>
+Move the desired folder to the correct path
+```bash
+sudo mv simplesamlphp-bootstrap-theme-main/bootstrap .
+```
 
-Delete the unnecessary files<br>
-```sudo rm -R simplesamlphp-bootstrap-theme-main*```<br>
+Delete the unnecessary files
+```bash
+sudo rm -R simplesamlphp-bootstrap-theme-main*
+```
 
 #### wget
 
-Open the right path:<br>
-```cd /var/simplesamlphp/modules/```<br>
+Open the right path:
+```bash
+cd /var/simplesamlphp/modules/
+```
 
-Download the repository via wget<br>
-```sudo wget https://github.com/disisto/simplesamlphp-bootstrap-theme/archive/refs/heads/main.zip```<br>
+Download the repository via wget
+```bash
+sudo wget https://github.com/disisto/simplesamlphp-bootstrap-theme/archive/refs/heads/main.zip
+```
 
-Unzip the downloaded repository<br>
-```sudo unzip main.zip```<br>
+Unzip the downloaded repository
+```bash
+sudo unzip main.zip
+```
 
-Move the desired folder to the correct path<br>
-```sudo mv simplesamlphp-bootstrap-theme-main/bootstrap .```<br>
+Move the desired folder to the correct path
+```bash
+sudo mv simplesamlphp-bootstrap-theme-main/bootstrap .
+```
 
-Delete the unnecessary files<br>
-```sudo rm -R simplesamlphp-bootstrap-theme-main/ main*```<br>
+Delete the unnecessary files
+```bash
+sudo rm -R simplesamlphp-bootstrap-theme-main/ main*
+```
 
 
 #### git
 
-Open the right path:<br>
-```cd /var/simplesamlphp/modules/```<br>
+Open the right path:
+```bash
+cd /var/simplesamlphp/modules/
+```
 
 Download the repository via git<br>
-```sudo git clone https://github.com/disisto/simplesamlphp-bootstrap-theme.git```<br>
+```bash
+sudo git clone https://github.com/disisto/simplesamlphp-bootstrap-theme.git
+```
 
-Move the desired folder to the correct path<br>
-```sudo mv simplesamlphp-bootstrap-theme/bootstrap .```<br>
+Move the desired folder to the correct path
+```bash
+sudo mv simplesamlphp-bootstrap-theme/bootstrap .
+```
 
-Delete the unnecessary files<br>
-```sudo rm -R simplesamlphp-bootstrap-theme```<br>
+Delete the unnecessary files
+```
+sudo rm -R simplesamlphp-bootstrap-theme
+```
 
 ---
 
@@ -106,7 +134,7 @@ File: ```/var/simplesamlphp/config/config.php```
 
 from:
 
-```
+```bash
     'module.enable' => [
         'exampleauth' => false,
         'core' => true,
@@ -117,7 +145,7 @@ from:
 
 to
 
-```
+```bash
     'module.enable' => [
         'bootstrap' => true,
         'exampleauth' => false,
@@ -130,10 +158,14 @@ to
 This can be done comfortably with the stream editor **sed**.
 
 Enable theme:
-```sed -i "/   'module.enable' => \[/a\        'bootstrap' => true," /var/simplesamlphp/config/config.php```
+```bash
+sed -i "/   'module.enable' => \[/a\        'bootstrap' => true," /var/simplesamlphp/config/config.php
+```
 
 Disable theme:
-```sudo sed -i "/'bootstrap' => true/d" /var/simplesamlphp/config/config.php```
+```bash
+sudo sed -i "/'bootstrap' => true/d" /var/simplesamlphp/config/config.php
+```
 
 ---
 
@@ -143,17 +175,27 @@ In order to select the desired theme, we need to adjust the config.php and adjus
 
 File: ```/var/simplesamlphp/config/config.php```
 
-```'theme.use' => 'default',``` to
+```bash
+'theme.use' => 'default',
+```
 
-```'theme.use' => 'bootstrap:5',```
+to
+
+```bash
+'theme.use' => 'bootstrap:5',
+```
 
 This can be done comfortably with the stream editor **sed**.
 
 Enable theme:
-```sudo sed -i "s/'theme\.use' => 'default',/'theme\.use' => 'bootstrap:5',/" /var/simplesamlphp/config/config.php```
+```bash
+sudo sed -i "s/'theme\.use' => 'default',/'theme\.use' => 'bootstrap:5',/" /var/simplesamlphp/config/config.php
+```
 
 Disable theme:
-```sudo sed -i "s/'theme\.use' => 'bootstrap:5',/'theme\.use' => 'default',/" /var/simplesamlphp/config/config.php```
+```bash
+sudo sed -i "s/'theme\.use' => 'bootstrap:5',/'theme\.use' => 'default',/" /var/simplesamlphp/config/config.php
+```
 
 Congratulations! 🎉 If you now request the login prompt, you will see that the template is in use. Let's do some customization in the next chapter.
 
@@ -174,7 +216,9 @@ When you open the login page for the first time, you have the desire to make cha
 
 All changes can be made in a single file:
 
-```/var/simplesamlphp/modules/bootstrap/themes/5/default/bootstrap.twig```
+```bash
+/var/simplesamlphp/modules/bootstrap/themes/5/default/bootstrap.twig
+```
 
 You will notice that in the first lines consists mostly of comments. These explain how the changes should look. Here they are explained again.
 
